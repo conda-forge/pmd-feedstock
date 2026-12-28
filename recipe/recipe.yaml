@@ -1,5 +1,5 @@
 context:
-  version: 7.19.0
+  version: "7.31.0"
 
 package:
   name: pmd
@@ -9,7 +9,7 @@ source:
   - git: https://github.com/pmd/pmd.git
     tag: pmd_releases/${{ version }}
   - url: https://github.com/pmd/pmd/archive/refs/tags/pmd_releases/${{ version }}.tar.gz
-    sha256: 7e728abcd593f2e9347eb82b712323519f156fd2c066852c5e229450e340068a
+    sha256: 2f3863fe504e9a688ab7f27dfc5150f57516c2af2f37035ded7a38678a0348cc
     target_directory: archive
 
 build:
